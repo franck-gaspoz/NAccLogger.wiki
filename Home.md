@@ -4,6 +4,7 @@
 ### wiki index
 - API design
 - usage
+- available loggers
 - examples
 
 
