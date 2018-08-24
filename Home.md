@@ -7,7 +7,7 @@ This API provides all functionnalities necessary to log text and data to differe
 
 The API is designed to run fast. Filters and formating can be controlled in a global way or individualy for each logger. It can store items in real time and delivers it in a deferred way by blocks. It supports multithreading contexts.
 
-### index
+### Index
 
 - Principles
 - Usage
