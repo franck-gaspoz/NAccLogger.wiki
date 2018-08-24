@@ -1,0 +1,1 @@
+![NaccLogger Class Diagram](http://franckgaspoz.fr/pub/NAccLoggerClassDiagram.png)
