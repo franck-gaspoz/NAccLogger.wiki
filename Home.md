@@ -2,7 +2,7 @@
 ## .NET Accurate Logger for C#
 
 ### wiki index
-- description
+- API design
 - usage
 - examples
 
