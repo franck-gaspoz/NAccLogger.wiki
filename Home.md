@@ -18,7 +18,9 @@ The API is designed to run fast. Filters and formating can be controlled in a gl
 
 ## 1. Principles
 
+### Class diagram
 
+![NAccLogger Class Diagram](http://franckgaspoz.fr/pub/NAccLoggerClassDiagram.png)
 
 ## 2. Usage
 
