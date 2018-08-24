@@ -24,6 +24,7 @@ The API is designed to run fast. Filters and formating can be controlled in a gl
 
 See class diagram on page [Class Diagram](https://github.com/franck-gaspoz/NAccLogger/wiki/Class-Diagram/)
 
+
 ## 2. Usage
 
 ### 2.1. Get and references NAccLogger package
@@ -38,7 +39,13 @@ In any class where you want to call the logger, add the using:
 
     using NAccLogger;
 
+### 2.2. Call the logger
+
+The logger is called throught the static facade of the API: the class **Log**. This class owns all the entry points to the API functions.
+
+
 ## 3. Available loggers
+
 
 ## 4. Examples
 
