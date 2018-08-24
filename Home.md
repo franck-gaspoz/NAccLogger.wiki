@@ -24,6 +24,18 @@ The API is designed to run fast. Filters and formating can be controlled in a gl
 
 ## 2. Usage
 
+### 2.1. Get and references NAccLogger package
+
+Using Visual Studio NuGet package manager, select your target project and type the command:
+
+`Install-Package NAccLogger`
+
+The package has no dependencies and contains only the file NAccLogger.dll
+
+In any class where you want to call the logger, add the using:
+
+`using NAccLogger;`
+
 ## 3. Available loggers
 
 ## 4. Examples
