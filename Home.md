@@ -30,13 +30,13 @@ See class diagram on page [Class Diagram](https://github.com/franck-gaspoz/NAccL
 
 Using Visual Studio NuGet package manager, select your target project and type the command:
 
-`Install-Package NAccLogger`
+    Install-Package NAccLogger
 
 The package has no dependencies and contains only the file NAccLogger.dll
 
 In any class where you want to call the logger, add the using:
 
-`using NAccLogger;`
+    using NAccLogger;
 
 ## 3. Available loggers
 
