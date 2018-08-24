@@ -3,7 +3,7 @@
 
 ### Description
 
-this API is used for logging text and data to different targets, allowing to select only relevant log items categories, log types and source objects. Several standard loggers are provided, but new ones can be developped in a very simple way. Each component can be extended in order to support new functionnalities.
+This API is used for logging text and data to different targets, allowing to select only relevant log items categories, log types and source objects. Several standard loggers are provided, but new ones can be developped in a very simple way. Each component can be extended in order to support new functionnalities.
 
 ### index
 - Principles
