@@ -9,12 +9,16 @@ Several standard loggers are provided, but new ones can be developped in a very 
 
 The API is designed to run fast. Filters and formating can be controlled in a global way or individualy for each logger. It can store items in real time and delivers it in a deferred way by blocks. It supports multithreading contexts.
 
+***
+
 ### Index
 
 - Principles
 - Usage
 - Available loggers
 - Examples
+
+***
 
 ## 1. Principles
 
