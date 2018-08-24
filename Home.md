@@ -28,7 +28,7 @@ See class diagram on page [Class Diagram](https://github.com/franck-gaspoz/NAccL
 
 ### 2.1. Get and references NAccLogger package
 
-Using Visual Studio NuGet package manager, select your target project and type the command:
+Install it from **NuGet**: from Visual Studio NuGet package manager, select your target project and type the command:
 
     Install-Package NAccLogger
 
